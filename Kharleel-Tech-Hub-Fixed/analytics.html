@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Analytics Workspace | Kharleel Tech Hub</title><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/experience.css"><link rel="stylesheet" href="assets/dashboard.css"></head>
+<body><header><div class="container nav"><a class="brand" href="index.html"><span class="brand-mark">K</span><span class="brand-name">KHARLEEL TECH HUB<small>Analytics workspace</small></span></a><a class="btn outline" href="index.html">Back to website</a></div></header>
+<main class="dashboard"><div class="container">
+<div class="dash-heading"><div><div class="eyebrow">Insights workspace</div><h1>Website analytics</h1><p>Explore audience trends and review reports in one place.</p></div><a id="ga-link" class="btn" href="https://analytics.google.com/analytics/web/" target="_blank" rel="noopener">Open Google Analytics ↗</a></div>
+<div class="dash-notice" id="data-status" role="status">No report loaded. Open Google Analytics for live reporting, or import a report to explore it locally.</div>
+<div class="dash-controls"><div><label for="period">Trend grouping</label><select id="period"><option value="day">Daily</option><option value="week">Weekly</option><option value="month">Monthly</option><option value="year">Yearly</option></select></div><div class="dash-buttons"><button class="btn secondary" id="demo" type="button">Explore sample data</button><button class="btn outline" id="download" type="button" disabled>Download summary CSV</button></div></div>
+<div class="metric-grid" id="metrics"></div>
+<section class="dash-panel trend-panel"><div class="panel-heading"><div><div class="eyebrow">Audience trend</div><h2>Visitors over time</h2></div></div><div id="trend" class="trend-chart" aria-label="Visitor trend chart"></div><p class="dash-caption">Visitor totals sum the daily user counts in the imported report. A returning visitor can appear on multiple days.</p></section>
+<div class="breakdown-grid">
+<section class="dash-panel"><div class="eyebrow">Audience</div><h2>Devices</h2><div id="devices" class="breakdown"></div></section>
+<section class="dash-panel"><div class="eyebrow">Acquisition</div><h2>Traffic sources</h2><div id="sources" class="breakdown"></div></section>
+<section class="dash-panel"><div class="eyebrow">Geography</div><h2>Visitor locations</h2><div id="locations" class="breakdown"></div></section>
+<section class="dash-panel"><div class="eyebrow">Content</div><h2>Popular pages</h2><div id="pages" class="breakdown"></div></section>
+</div>
+<section class="dash-panel import-panel"><div class="eyebrow">Local reports</div><h2>Import a GA4 CSV export</h2><p>Choose the report type matching your export. Files stay in this browser tab. Import each breakdown separately. Reports reflect the date range selected in Google Analytics.</p>
+<div class="import-fields"><div><label for="report-type">Report type</label><select id="report-type"><option value="daily">Daily totals</option><option value="devices">Devices</option><option value="sources">Traffic sources</option><option value="locations">Locations</option><option value="pages">Pages</option></select></div><div><label for="report-file">CSV file</label><input id="report-file" type="file" accept=".csv,text/csv"></div></div>
+<div style="margin-top:14px;max-width:360px"><label for="period-users">Total users for the report period (optional)</label><input id="period-users" type="number" min="0" step="1" placeholder="From the GA4 totals row"></div>
+<p class="dash-caption">Daily totals require Date and Total users (or Users). Views, Sessions, Average engagement time per session and Event count are optional. Breakdown reports require a matching dimension and a numeric metric.</p><p id="import-status" class="editor-status" role="status"></p></section>
+</div></main><footer><div class="container"><p>Kharleel Tech Hub · Analytics workspace</p></div></footer>
+<script src="assets/analytics-config.js"></script><script src="assets/dashboard.js"></script></body></html>
+
+
+

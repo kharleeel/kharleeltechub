@@ -1,0 +1,14 @@
+KHARLEEL TECH HUB - VERCEL DEPLOYMENT
+
+1. Extract the ZIP. The folder you upload must directly contain index.html,
+   services.html, about.html, contact.html, vercel.json and the assets folder.
+2. For Vercel Drop, upload this folder or the ZIP. Choose index.html as the
+   homepage if prompted.
+3. For a Git-connected project, place these files in the repository root or
+   select the folder containing index.html as the project's Root Directory.
+4. In Settings > Build and Deployment, use Framework Preset Other. Leave
+   Build Command empty and use . for Output Directory. Redeploy after changes.
+5. Open the latest deployment URL. Check /, /services.html and /contact.html.
+
+This is a static HTML site. No build step is needed. The analytics integration
+remains off until a GA4 measurement ID is entered in assets/analytics-config.js.
